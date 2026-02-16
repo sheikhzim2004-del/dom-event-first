@@ -1,0 +1,43 @@
+<!-- 🧠 Task 1 (Easy)
+🎯 কাজ:
+১. Event Delegation ব্যবহার করে
+২. যেই item এ click করবে
+৩. তার text console এ দেখাবে -->
+
+<!-- Button click করলে নতুন <li> add হবে।
+এবং নতুন item এও click করলে কাজ করতে হবে।
+👉 এখানে delegation ব্যবহার করতেই হবে। -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Delegation</title>
+    <!-- tailwind -->
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+          <style>
+
+          </style>
+</head>
+
+<body>
+    <section class="container mx-auto space-y-2 text-center border-12 rounded-xl border-l-rose-600 m-[30px] px-5 py-10 bg-orange-50 relative">
+            <h1 class="text-4xl font-extrabold text-fuchsia-700 bg-amber-200 inline-block p-3 rounded-xl">Random Text</h1>
+        <ul id="list">
+            <li class="color text-2xl font-semibold text-red-600 ">Dom</li>
+            <li class="color text-2xl font-semibold text-green-600 ">Doma</li>
+            <li class="color text-2xl font-semibold text-blue-600 ">Dom</li>
+        </ul>
+        <button id="btn" class="text px-4 py-2 rounded-lg bg-indigo-500 text-white text-2xl">Click Me</button>
+        <div class="absolute bottom-1 right-1">
+            <h4 class="text-[15px] font-bold text-lime-600">Created by 2 friends</h4>
+            <p class="text-[10px] text-red-950 font-extrabold">GPT and Me</p>
+        </div>
+    </section>
+    <script src="./dom.js"></script>
+</body>
+
+</html>
